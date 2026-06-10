@@ -38,13 +38,27 @@ age = 20
 # else:
 # 	print("불합격")
 	
-score = 75
+# score = 75
 
-if score >= 90:
-	print("A")
-elif score >= 80:
-	print("B")
-elif score >= 70:
-	print(score,"점이라서 C이군요ㅜㅜ") # 75점이라서 C이군요 ㅜㅜ
-else:
-	print("F")
+# if score >= 90:
+# 	print("A")
+# elif score >= 80:
+# 	print("B")
+# elif score >= 70:
+# 	print(score,"점이라서 C이군요ㅜㅜ") # 75점이라서 C이군요 ㅜㅜ
+# else:
+# 	print("F")
+
+
+
+fruits = ["사과", "바나나", "포도"]
+
+for fruit in fruits:
+    print(fruit)
+
+
+for ch in "python":
+    if(ch != 't') :
+    	print(ch)
+    else :
+        print("다필요없어")
